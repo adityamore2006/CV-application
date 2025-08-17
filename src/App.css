@@ -1,0 +1,56 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  max-width: none;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left;
+}
+
+.app-container {
+  display: flex;
+  gap: 0;
+  height: 100vh;
+  padding: 0;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+
+/* left column (sidebar) */
+.sidebar {
+  width: 320px; /* fixed width for sidebar */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* each stacked section */
+.section {
+  background: #f6f7fb;
+  border: 1px solid #e0e4ea;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+}
+
+/* right column (live CV preview) */
+.preview {
+  flex: 1;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  padding: 20px;
+  border-radius: 6px;
+  overflow: auto;
+}
+
+.cv-header {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Advanced responsive rules removed so you can focus on React components */
